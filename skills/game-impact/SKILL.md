@@ -5,7 +5,7 @@ description: Use when building characters and props for an Unreal Engine game, m
 
 # Characters and heavy blows
 
-Read `game-design-guide` first. How people move in general: `game-movement`. Magic and projectiles: `game-spells`.
+Read `game-design-guide` first. How people move in general: `game-movement`. Magic and projectiles: `game-spells`. Weapons, slow motion and fight cameras: `game-fight-scenes`.
 
 ## Building the character
 | Step | Goal | Check |
