@@ -5,7 +5,7 @@ description: Use when working on the sea, waves, foam, shore, water colour, boat
 
 # Sea, boats and storms
 
-Read `game-design-guide` first. Rivers and waterfalls: `game-world`.
+Read `game-design-guide` first. Rivers and waterfalls: `game-world`. Rain on land: `game-rain`.
 
 | Technique | What it gives | Where to start in Unreal | Check |
 |---|---|---|---|

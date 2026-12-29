@@ -1,6 +1,6 @@
 # Game skills for Claude Code
 
-Eight skills that help Claude Code build a 3D game in Unreal Engine 5. Each one lists techniques in plain words: what the technique gives you, where to start in Unreal and how to check that it worked.
+Nine skills that help Claude Code build a 3D game in Unreal Engine 5. Each one lists techniques in plain words: what the technique gives you, where to start in Unreal and how to check that it worked.
 
 They were made while building a third-person story game. The numbers are starting points, so test them in your own game.
 
@@ -13,13 +13,14 @@ They were made while building a third-person story game. The numbers are startin
 | [game-world](skills/game-world/SKILL.md) | Terrain, sky, plants, rock, caves, rivers, fire, smoke and creatures |
 | [game-flight](skills/game-flight/SKILL.md) | Planes, flying and towns seen from above |
 | [game-sea](skills/game-sea/SKILL.md) | Sea, boats, cloth, storms and lightning |
+| [game-rain](skills/game-rain/SKILL.md) | Rain, wet ground, puddles, drips, fogged glass and wet cloth |
 | [game-surface](skills/game-surface/SKILL.md) | Materials, shadows, reflections, fog, glow and film look |
 | [game-performance](skills/game-performance/SKILL.md) | Frame time, memory and size of the finished game |
 | [game-impact](skills/game-impact/SKILL.md) | Building characters and staging heavy blows |
 
 ## Install
 
-Copy the folders inside `skills/` into `.claude/skills/` of your project, so that you get for example `.claude/skills/game-world/SKILL.md`. Then start a new Claude Code session there. Copy all eight, because they refer to each other.
+Copy the folders inside `skills/` into `.claude/skills/` of your project, so that you get for example `.claude/skills/game-world/SKILL.md`. Then start a new Claude Code session there. Copy all nine, because they refer to each other.
 
 ## Use
 
