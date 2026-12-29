@@ -5,7 +5,7 @@ description: Use when working on fire, flames, firelight, flicker, heat haze, em
 
 # Fire, sparks and hot metal
 
-Read `game-design-guide` first. Glow, fog and film look: `game-surface`. Cost of particles and lights: `game-performance`.
+Read `game-design-guide` first. Glow, fog and film look: `game-surface`. Cost of particles and lights: `game-performance`. Fire as a spell or arrow: `game-spells`.
 
 ## Flames and their light
 | Technique | What it gives | Where to start in Unreal | Check |
