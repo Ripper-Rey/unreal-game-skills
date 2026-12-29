@@ -25,3 +25,7 @@ Copy the folders inside `skills/` into `.claude/skills/` of your project, so tha
 ## Use
 
 Ask for what you need, for example "the feet slide when my character runs" or "this rock looks like plastic". Claude picks the matching skill.
+
+## Licence
+
+[MIT](LICENSE). You may use, change and share these skills, also in commercial games, as long as you keep the licence text.
