@@ -21,6 +21,7 @@ Every technique has to serve the game. Before building, look for the project's o
 | Planes, flying, cities seen from above | `game-flight` |
 | Sea, boats, cloth, storms, lightning | `game-sea` |
 | Rain, wet ground, puddles, fogged glass, wet cloth | `game-rain` |
+| Flames, embers, sparks, hot metal, smoke in a room | `game-fire` |
 | Materials, shadows, reflections, fog, glow, film look | `game-surface` |
 | Frame time, memory, build size | `game-performance` |
 | Building characters, heavy blows, breaking things | `game-impact` |

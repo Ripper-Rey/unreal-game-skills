@@ -5,7 +5,7 @@ description: Use when something in an Unreal Engine scene looks like plastic, fl
 
 # Surfaces and the light on them
 
-Read `game-design-guide` first. Wet ground and rain: `game-rain`.
+Read `game-design-guide` first. Wet ground and rain: `game-rain`. Fire and hot metal: `game-fire`.
 
 | Technique | What it fixes | Where to start in Unreal | Check |
 |---|---|---|---|

@@ -5,7 +5,7 @@ description: Use when working on terrain, hills, horizon, sky, haze, sunbeams, j
 
 # World and creatures
 
-Read `game-design-guide` first. Sea: `game-sea`. Materials: `game-surface`.
+Read `game-design-guide` first. Sea: `game-sea`. Fire up close: `game-fire`. Materials: `game-surface`.
 
 ## Land and plants
 | Technique | What it gives | Where to start in Unreal | Check |
