@@ -5,7 +5,9 @@ description: Use when working on how characters move in Unreal Engine - walking,
 
 # Character movement
 
-Read `game-design-guide` first. Heavy blows: `game-impact`. Staged fights and slow motion: `game-fight-scenes`. Animals: `game-animals`.
+**Building or repairing? Read `details.md` in this folder too:** values to start from, recipes, common faults with their causes, and how to measure.
+
+New feature? Read `game-design-guide` first. Heavy blows: `game-impact`. Staged fights and slow motion: `game-fight-scenes`. Animals: `game-animals`.
 
 | Technique | What it fixes | Where to start in Unreal | Check |
 |---|---|---|---|

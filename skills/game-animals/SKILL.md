@@ -5,7 +5,9 @@ description: Use when rigging or animating an animal or other four-legged creatu
 
 # Animals that move like animals
 
-Read `game-design-guide` first. How an animal senses and hunts: `game-world`. People: `game-movement`.
+**Building or repairing? Read `details.md` in this folder too:** values to start from, recipes, common faults with their causes, and how to measure.
+
+New feature? Read `game-design-guide` first. How an animal senses, hunts and flees: `game-creature-ai`. People: `game-movement`.
 
 Work in this order: study, skeleton, movement, muscles, polish. Muscles on a wrong skeleton only hide the mistake.
 

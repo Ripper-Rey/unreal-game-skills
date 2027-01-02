@@ -5,6 +5,8 @@ description: Use when planning, building or reviewing features for an Unreal Eng
 
 # Game design guide
 
+**Planning with several people or helpers? Read `details.md` in this folder too:** judging an idea, the list of work, hand-overs, and what "done" needs.
+
 Every technique has to serve the game. Before building, look for the project's own design notes and follow them. If there are none, ask for the few facts below and write them down in the project.
 
 ## Facts to know first
@@ -26,6 +28,14 @@ Every technique has to serve the game. Before building, look for the project's o
 | Staged fights, weapon contact, slow motion, fight cameras | `game-fight-scenes` |
 | Rigging and animating animals | `game-animals` |
 | Materials, shadows, reflections, fog, glow, film look | `game-surface` |
+| Scenes, shots, cuts, reveals, references from film | `game-directing` |
+| Camera rigs, blends, focus, jitter, clipping | `game-camera` |
+| Faces, eyes, lips, feelings, hair | `game-faces` |
+| Sound, voices, steps, silence, loudness | `game-sound` |
+| How enemies, animals and companions behave | `game-creature-ai` |
+| Levels, ways, borders, hiding places | `game-level-design` |
+| Hints, subtitles, menus, controls, saving | `game-interface` |
+| Tests, faults, proof that something is done | `game-testing` |
 | Frame time, memory, build size | `game-performance` |
 | Building characters, heavy blows, breaking things | `game-impact` |
 

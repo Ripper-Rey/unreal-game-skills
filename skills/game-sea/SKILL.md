@@ -1,11 +1,13 @@
 ---
 name: game-sea
-description: Use when working on the sea, waves, foam, shore, water colour, boats and floating, cloth or sails in the wind, storm clouds, rain, spray, lightning, thunder, breaking wood, or tentacles and vines that reach and grip in Unreal Engine.
+description: Use when working on the sea, waves, foam, shore, water colour, boats and floating, cloth or sails in the wind, storm clouds, rain at sea, spray, lightning, thunder, breaking wood, or tentacles and vines that reach and grip in Unreal Engine.
 ---
 
 # Sea, boats and storms
 
-Read `game-design-guide` first. Rivers and waterfalls: `game-world`. Rain on land: `game-rain`.
+**Building or repairing? Read `details.md` in this folder too:** values to start from, recipes, common faults with their causes, and how to measure.
+
+New feature? Read `game-design-guide` first. Rivers and waterfalls: `game-world`. Rain on land: `game-rain`.
 
 | Technique | What it gives | Where to start in Unreal | Check |
 |---|---|---|---|

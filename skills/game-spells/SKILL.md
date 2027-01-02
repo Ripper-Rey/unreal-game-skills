@@ -1,11 +1,13 @@
 ---
 name: game-spells
-description: Use when working on spells, magic, elemental arrows or other projectiles, casting and release, fire, lightning or ice effects, impact marks, scorch or frost on surfaces, shockwave rings, or camera shake in Unreal Engine.
+description: Use when working on spells, magic, elemental arrows or other projectiles, casting and release, magic fire, lightning or ice, scorch or frost marks and shockwave rings in Unreal Engine.
 ---
 
 # Spells and elemental projectiles
 
-Read `game-design-guide` first. If the game has no magic, take only what fits, such as impact marks and camera shake. Flames and embers in detail: `game-fire`. Heavy blows: `game-impact`. Natural lightning: `game-sea`.
+**Building or repairing? Read `details.md` in this folder too:** values to start from, recipes, common faults with their causes, and how to measure.
+
+New feature? Read `game-design-guide` first. If the game has no magic, take only what fits, such as impact marks and camera shake. Flames and embers in detail: `game-fire`. Heavy blows: `game-impact`. Natural lightning: `game-sea`.
 
 Every spell has the same four beats: gather, release, flight, impact. Build them in plain grey first and get the timing right. Add the element afterwards.
 

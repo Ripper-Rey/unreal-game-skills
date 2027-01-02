@@ -1,18 +1,20 @@
 ---
 name: game-performance
-description: Use when an Unreal Engine scene is slow, stutters or uses too much memory or disk, or when adding models, plants, lights, particles, textures or sounds, setting LODs, or packaging a game.
+description: Use when an Unreal Engine scene is slow, has low FPS or too many milliseconds per frame, stutters or uses too much memory or disk, or when adding models, plants, lights, particles, textures or sounds, setting LODs, or packaging a game.
 ---
 
 # Speed and size
 
-Read `game-design-guide` first.
+**Building or repairing? Read `details.md` in this folder too:** values to start from, recipes, common faults with their causes, and how to measure.
+
+New feature? Read `game-design-guide` first.
 
 **Measure, change one thing, measure again**: same view, running game, target resolution. `stat unit` shows whether the game thread, the render thread or the graphics card is the slow part. `stat gpu` and Unreal Insights show where the time goes. Do not optimise before you know which one it is.
 
 | Technique | What it saves | In Unreal |
 |---|---|---|
-| Frustum culling | Drawing what is outside the view | Built in. Look for objects with huge bounds |
-| Occlusion culling | Drawing what is hidden | Built in. Same check |
+| Distance limits | Small things nobody sees far away | Cull distance per plant or object. Look for objects with huge bounds, they are never skipped |
+| Upscaling | Pixels | Draw at a lower resolution and let TSR or the card maker's upscaler enlarge it |
 | Instancing | Draw calls for repeated things | Instanced or hierarchical instanced static meshes |
 | Levels of detail | Triangles far away | Nanite or simpler versions. Hair needs its own steps |
 | Impostors | Whole trees or buildings at the horizon | Flat pictures for far things |
@@ -21,7 +23,6 @@ Read `game-design-guide` first.
 | Compression | Memory and disk | Per model and texture, compared close up |
 | Trim sheets | Many small textures | One shared texture for walls, frames and panels |
 | Packing only what is used | Size of the finished game | Check which maps and folders are cooked, use the Size Map |
-| Made sounds | Sound files | Good for hums and wind, poor for voices and animals |
 | Made from a seed | Stored layouts | Save the result when loading must always look the same |
 
 ## Rules

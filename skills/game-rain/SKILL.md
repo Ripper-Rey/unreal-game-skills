@@ -5,7 +5,9 @@ description: Use when working on rain, overcast light, wet ground, puddles, ripp
 
 # Rain and wet surfaces
 
-Read `game-design-guide` first. Storms at sea and lightning: `game-sea`. Dry materials: `game-surface`.
+**Building or repairing? Read `details.md` in this folder too:** values to start from, recipes, common faults with their causes, and how to measure.
+
+New feature? Read `game-design-guide` first. Storms at sea and lightning: `game-sea`. Dry materials: `game-surface`.
 
 Start with one value for how hard it rains, from 0 to 1. Light, wetness, ripples, drips and sound all read it. Some may lag behind, for example the ground dries slowly, but none may contradict it.
 

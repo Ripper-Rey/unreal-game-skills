@@ -1,11 +1,13 @@
 ---
 name: game-fight-scenes
-description: Use when staging a fight or stunt in Unreal Engine - motion capture, sword or other weapon contact, sparks, afterimages, moonlit silhouettes, slow motion, speed ramps, freezing a moment, or a camera that circles a frozen pose.
+description: Use when staging a fight or stunt in Unreal Engine - motion capture, sword or other weapon contact, sparks, afterimages, moonlit silhouettes, slow motion, speed ramps, freezing a moment, a camera that circles a frozen pose, or a game that stays in slow motion after a skip, death or menu.
 ---
 
 # Fight scenes: motion, contact, time and camera
 
-Read `game-design-guide` first. Foot sliding, warping and ragdoll: `game-movement`. Charge-up, shockwave and breaking things: `game-impact`. Sparks from fire: `game-fire`.
+**Building or repairing? Read `details.md` in this folder too:** values to start from, recipes, common faults with their causes, and how to measure.
+
+New feature? Read `game-design-guide` first. Foot sliding, warping and ragdoll: `game-movement`. Charge-up, shockwave and breaking things: `game-impact`. Sparks from fire: `game-fire`. Shots and faces: `game-directing`.
 
 Work in this order: movement, contact, time, camera, look. Use plain grey figures until the movement is right. If a fight is dull in grey, effects will not save it.
 

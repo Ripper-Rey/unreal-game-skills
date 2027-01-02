@@ -5,14 +5,16 @@ description: Use when something in an Unreal Engine scene looks like plastic, fl
 
 # Surfaces and the light on them
 
-Read `game-design-guide` first. Wet ground and rain: `game-rain`. Fire and hot metal: `game-fire`.
+**Building or repairing? Read `details.md` in this folder too:** values to start from, recipes, common faults with their causes, and how to measure.
+
+New feature? Read `game-design-guide` first. Wet ground and rain: `game-rain`. Fire and hot metal: `game-fire`.
 
 | Technique | What it fixes | Where to start in Unreal | Check |
 |---|---|---|---|
 | Procedural noise | Flat or repeating colour | Several sizes of noise in colour and roughness | near and far picture |
 | Normal mapping | No cracks, seams or grain | Detail normal on top of the main one | light from the side |
 | Roughness map | Everything shines the same | Wet against dry, polished against worn | move a light across it |
-| Ambient occlusion | Objects seem to float | Lumen, screen-space occlusion and contact shadows | close-up at the ground |
+| Ambient occlusion | Objects seem to float | Lumen has its own short-range occlusion; without Lumen use screen-space occlusion. Contact shadows in both cases | close-up at the ground |
 | Soft shadows | Hard edges everywhere | Virtual Shadow Maps and the sun's source angle | sharp at the foot, soft far away |
 | Subsurface scattering | Skin and leaves look solid | Subsurface or Two Sided Foliage shading models | against the light |
 | Fresnel rim light | Person melts into the background | A real light behind the person before any material trick | dark background |

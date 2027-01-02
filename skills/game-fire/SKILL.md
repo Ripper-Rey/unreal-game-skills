@@ -5,14 +5,16 @@ description: Use when working on fire, flames, firelight, flicker, heat haze, em
 
 # Fire, sparks and hot metal
 
-Read `game-design-guide` first. Glow, fog and film look: `game-surface`. Cost of particles and lights: `game-performance`. Fire as a spell or arrow: `game-spells`.
+**Building or repairing? Read `details.md` in this folder too:** values to start from, recipes, common faults with their causes, and how to measure.
+
+New feature? Read `game-design-guide` first. Glow, fog and film look: `game-surface`. Cost of particles and lights: `game-performance`. Fire as a spell or arrow: `game-spells`.
 
 ## Flames and their light
 | Technique | What it gives | Where to start in Unreal | Check |
 |---|---|---|---|
-| Blackbody colour | Believable fire colours | BlackBody material node, about 900 K at the edge to 1500 K in the core | core is yellow-white, not a pure white patch |
+| Blackbody colour | Believable fire colours | BlackBody material node, about 900 K at the edge to 1500 K in the core. It gets dark very quickly below 2500 K, so multiply the result by a strength set by eye | core is orange to yellow, not a pure white patch |
 | Turbulence | Flames that curl and tear apart | Curl Noise Force in Niagara, or a baked fluid flipbook | film, no flag-like waving |
-| Flicker | Room that lives with the fire | Smooth noise on light strength, small changes around 8 times a second, plus a slower drift. Move the light a little so shadows move too | film of the wall |
+| Flicker | Room that lives with the fire | Smooth noise on light strength. The speed depends on size: a torch about 7 times a second, a camp fire about 2, a large fire about 1, with small quick changes on top. Move the light a little so shadows move too | film of the wall |
 | Heat haze | Air that bends | Refraction material on a few soft particles above the flame | strongest close to the fire, gone higher up |
 
 ## Embers and sparks
@@ -33,7 +35,7 @@ Read `game-design-guide` first. Glow, fog and film look: `game-surface`. Cost of
 | Technique | What it gives | Where to start in Unreal | Check |
 |---|---|---|---|
 | Smoke by density | Thick smoke hides, thin smoke veils | Opacity = 1 - exp(-density x distance). Local fog volume, or few large lit particles under the roof | roof fades, faces stay clear |
-| Low exposure | Only the fire speaks | Fixed exposure, about 1.3 stops down (a factor of 0.4) as a start | player still sees the way |
+| Low exposure | Only the fire speaks | Fixed exposure, about 1.3 stops down (a factor of 0.4) as a start. Only after the fire has a real light | player still sees the way |
 
 ## Rules
 - One temperature drives colour, glow and light. If they are set apart, they drift apart.
