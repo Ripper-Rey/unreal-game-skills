@@ -42,6 +42,28 @@ Textures for roughness, normal and masks must not be saved as sRGB colour. This 
 
 **Planar reflections** need the project setting `r.AllowGlobalClipPlane`, which makes everything a little slower even where no mirror is in view, and draw the scene again.
 
+## What people say, and what they may mean
+| They say | Look at |
+|---|---|
+| "It sparkles when I move" as a complaint | Too fine normal detail and bright edges smaller than a pixel |
+| "Make it sparkle" | Glints that depend on the view, or a few floating specks. Decide if it belongs to the thing or to the air |
+| "The sign should light the street" | A real light beside the glowing letters. Test: glow off, is the ground still coloured? |
+| "Everything smears when I turn" | Motion blur, or the picture smoothing over time. Switch each off once |
+| "It should look expensive" | One clear light, calm background, few bright places. Not more effects |
+| "Make it huge" | A person for size, something near that passes by, haze far away, slow movement |
+
+**Reflections that vanish when you look away** come from the picture on the screen only. Turn slowly until the source leaves the view. If it matters there, use Lumen with ray tracing, a probe or a planar mirror.
+
+**If everything shines, nothing does.** Before you add light to the important thing, take it away from the rest.
+
+## Small material maths that often goes wrong
+- **Dissolving with a glowing edge:** cut = amount x (1 + width) - width. Hide where noise is at or below cut; glow between cut and cut + width. With the plain amount, edges glow although nothing dissolves yet.
+- **SmoothStep** needs the smaller value first. Turn the result round with "one minus", not by swapping.
+- **Directions** passed from the corners of a triangle get shorter on the way. Normalise them in the pixel part before comparing.
+- Keep all directions of one calculation in the same space, world or view.
+- **Time** grows all the time and gets coarse after hours. Let it wrap round at a full cycle.
+- Look up textures as rarely as possible. That is usually the expensive part.
+
 ## Faults
 | You see | Usual cause | Repair |
 |---|---|---|

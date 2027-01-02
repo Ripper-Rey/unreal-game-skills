@@ -19,6 +19,8 @@ New feature? Read `game-design-guide` first. Frame time: `game-performance`.
 Test the left side automatically. For the right side make pictures and films that are easy to judge: same place, same moment, before and after side by side.
 
 ## A new test must fail first
+Put rules into plain functions without a world; they can be tested in milliseconds. Use a small test map only for what needs actors.
+
 Write the test, run it on the old version, see it fail for the right reason. Then repair. A test that was never red proves nothing. Never loosen a limit to make it green; if the limit was wrong, say so and explain why.
 
 ## A simple test in Unreal

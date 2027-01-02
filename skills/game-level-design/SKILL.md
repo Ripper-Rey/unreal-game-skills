@@ -19,7 +19,7 @@ Write these down from the running game, not from the settings:
 | Highest ledge that can be climbed | Cliffs |
 | Width of the body plus the camera | Doors, caves |
 
-Design with three groups: surely possible (up to 80 % of the measure), surely impossible (150 % and more), and nothing between. Places that look almost possible waste the player's time.
+Design with three groups: surely possible (up to 70 or 80 % of the measure; optional challenges up to 95 %), surely impossible (150 % and more), and nothing between. Places that look almost possible waste the player's time.
 
 Distances in seconds: 5 to 15 s between small things worth seeing, 30 to 60 s between important ones at running speed.
 
@@ -30,6 +30,19 @@ Distances in seconds: 5 to 15 s between small things worth seeing, 30 to 60 s be
 4. Only then a map to scale.
 
 Build it in grey, walk it, change it. Decorate when walking it is already interesting.
+
+## Teach before you test
+Each new thing comes four times: alone and harmless, then with a little movement, then in an unexpected way, and only then in danger. Mark in the list of moments where each ability is met first. If its first time is in a chase, move it.
+
+Strength goes up like a saw: every peak a little higher, with rest between, and rest right before the highest. More than two strong moments in a row make people numb.
+
+## Let a small program check the plan
+Write places and ways as data: from, to, what it needs, what the place gives. One direction per line, so a cliff to jump down is one line and a door is two. Then search from the start with "place + things I have" as the state. It reports:
+- goals that cannot be reached, for example a key behind its own door
+- places you can enter but never leave
+- keys that nothing needs
+
+It finds in a second what testers find after hours. Run it again after every change.
 
 ## Lead without arrows
 | Tool | How |

@@ -40,12 +40,18 @@ In 5.9 only "enemies" is switched on by default; neutral and friendly are off. A
 
 Hearing: `UAISense_Hearing::ReportNoiseEvent(World, Place, Loudness, Instigator, MaxRange, Tag)`. Send it from steps, falls and thrown things. Loudness by speed and ground. Hearing has its own three affiliation switches with the same defaults.
 
+Look 5 to 10 times a second, not every frame, and not all creatures in the same frame. Cheap questions first: distance, then angle, then the trace. Decisions read only the written result (sees, heard, last place); they never trace themselves. Between seeing and reacting leave 0.2 to 0.5 s.
+
 Several points on the player's body should be tested for sight, for example head, chest and feet. One point gives unfair results behind a low wall. In C++ the player answers this through `IAISightTargetInterface::CanBeSeenFrom`.
 
 ## State tree or behavior tree
 - Clear states with clear changes, as in the table: State Tree or a small state machine in code.
 - Many possible actions by priority that interrupt each other: Behavior Tree.
 - Keep timing, distances and speeds in data, not inside the nodes.
+- Stay at least 0.5 s in each state. More than two changes a second is a fault.
+- Ways out that count everywhere (dead, stunned) are checked in one place before all states.
+- Behavior Tree: a branch is interrupted by a changed key only if its decorator says so (Observer Aborts). None (shown as "Nothing") is the default and the usual reason why a creature finishes its walk first.
+- Task nodes written in C++ are shared by all creatures with the same tree. Values of one run kept in a member variable get mixed up as soon as there are two creatures. Use the node memory, or set `bCreateNodeInstance = true`. Blueprint tasks have their own copy for each creature, but reset their variables at every start.
 - Every task must be able to end: done, failed or interrupted. In each of the three it cleans up speed, sound and animation.
 
 ## Movement
@@ -54,6 +60,9 @@ Several points on the player's body should be tested for sight, for example head
 - Big creatures need their own navigation agent size. Otherwise they get stuck on trees that the mesh ignores.
 - Stuck check: less than 50 cm in 1 s although it wants to move. Then: step back, new path, other target. Count how often.
 - Turning takes time and space in proportion to size.
+- Look for a new way only when the goal has moved 1 to 2 m, or every 0.25 to 0.5 s. Twice failed: do something else.
+- A waypoint counts as reached within the distance covered in one frame, or the creature circles around it.
+- Avoid first, then follow the way. If both are simply added up, they can cancel out and it stands still in front of the tree.
 
 ## Animals that flee
 Look up first. Then run when the player comes near, quickly or loudly. Direction: away from the player, but bent toward cover and around obstacles. Run further than needed, stop, look back. One that starts makes the others start a little later.

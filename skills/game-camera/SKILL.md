@@ -24,6 +24,8 @@ Most camera faults come from two systems writing at once. Keep one place that de
 | Sideways | 30 to 60 cm |
 | Field of view | 70 to 90 degrees across, story scenes 35 to 60 |
 | Look up and down | about -70 to +60 degrees |
+| Look ahead | 50 to 150 cm in the direction of movement, eased in over 0.2 to 0.4 s, or it whips at each turn |
+| Quiet zone | the person may move a little in the picture before the camera follows |
 | Follow smoothing | 0.05 to 0.15 s sideways, slower up and down |
 | Blend to a cutscene | 0.5 to 1.5 s, or a clean cut |
 
@@ -73,7 +75,7 @@ FVector UMyArm::BlendLocations(const FVector& Desired, const FVector& Hit, bool 
 
 ## Cuts
 - On a cut, tell the engine: `SetGameCameraCutThisFrame()` on the camera manager. Otherwise motion blur and frame history smear the old picture over the new one.
-- Reset every smoothing value on a cut, or the camera flies in.
+- Reset every smoothing value on a cut, or the camera flies in. The same after a teleport, a respawn and loading.
 - Load what the new view needs before you cut.
 
 ## Focus

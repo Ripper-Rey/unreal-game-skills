@@ -13,7 +13,7 @@ Screen size test: set `r.ScreenPercentage 50`. If the card's time falls a lot, t
 ## Measure so the number can be trusted
 1. Same place, same camera path, same moment of the day, packaged or standalone game rather than the editor window.
 2. Warm up once. The first run includes compiling and loading.
-3. At least two runs before and two after. If two identical runs differ by 0.5 ms, a gain of 0.3 ms is not proven.
+3. At least three runs before and three after. Switch off the frame limit for measuring, since 4 ms and 15 ms both show 60, and check once more with it. If two identical runs differ by 0.5 ms, a gain of 0.3 ms is not proven.
 4. Write down the middle value, the slowest 5 %, and how many frames missed the limit. An average hides stutter.
 5. Note the power mode, temperature, driver and overclock. Only compare runs with the same ones.
 6. Close programs that hold graphics memory. A scene that is suddenly slower everywhere by the same amount is often the computer, not the game.
@@ -52,6 +52,18 @@ Measure after each step and keep only what helps. Where a console setting is nam
 **Laptop first checks:** plugged in, highest power mode, the strong graphics card is really the one in use (the log names it at start), no frame limit, and the speed after ten minutes, not in the first one.
 
 Example for an outdoor view, 16.6 ms in all: geometry 3.5, shadows 3, light and reflections 4, materials 2, fog and sky 1, effects 0.5, picture finish and upscaling 1.5, spare 1.
+
+## Less work beats faster work
+- Not every frame: senses, hints and far people a few times a second, spread over the frames.
+- Only near ones: ask a grid or a trigger instead of everybody.
+- Remember results until something changes.
+- Spread loading and building over many frames.
+
+**Find the reason before the repair.** Example particles: same number, half the size. Faster? Then it is the covered area. If not, half the number at the same area.
+
+**Pools cost memory.** First prove that creating and deleting is the cause.
+
+**Long measurements:** `stat hitches` reports single long frames, and the CSV profiler writes every frame to a file you can compare. Play 15 minutes and compare the first minute with the last: heat and piled-up objects show only then.
 
 ## Budget
 Share 16.6 ms before building. Example for one story scene: shadows 3, base geometry 3, light and reflections 4, hair and skin 2, effects 1.5, film look 1, spare 2. Leave the spare. A scene without it fails the day something is added.

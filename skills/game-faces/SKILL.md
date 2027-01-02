@@ -5,7 +5,7 @@ description: Use when working on faces in a game - emotions, eyes, blinking, gaz
 
 # Living faces
 
-New feature? Read `game-design-guide` first. Camera on a face: `game-camera`, `game-directing`. Skin material: `game-surface`.
+New feature? Read `game-design-guide` first. Camera on a face: `game-camera`, `game-directing`. Skin material: `game-surface`. Order and choice of lines: `game-conversations`.
 
 ## Order of what people notice
 1. Eyes: where they look, and whether they live

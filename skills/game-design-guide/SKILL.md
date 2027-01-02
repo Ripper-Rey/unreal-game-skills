@@ -35,6 +35,9 @@ Every technique has to serve the game. Before building, look for the project's o
 | How enemies, animals and companions behave | `game-creature-ai` |
 | Levels, ways, borders, hiding places | `game-level-design` |
 | Hints, subtitles, menus, controls, saving | `game-interface` |
+| Conversations, choices, remarks during play | `game-conversations` |
+| Falling, stacking, thrown things, collisions | `game-physics` |
+| C++, Blueprints, input code, the packaged game | `game-code` |
 | Tests, faults, proof that something is done | `game-testing` |
 | Frame time, memory, build size | `game-performance` |
 | Building characters, heavy blows, breaking things | `game-impact` |

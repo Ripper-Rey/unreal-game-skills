@@ -7,7 +7,7 @@ description: Use when working on the sea, waves, foam, shore, water colour, boat
 
 **Building or repairing? Read `details.md` in this folder too:** values to start from, recipes, common faults with their causes, and how to measure.
 
-New feature? Read `game-design-guide` first. Rivers and waterfalls: `game-world`. Rain on land: `game-rain`.
+New feature? Read `game-design-guide` first. Rivers and waterfalls: `game-world`. Rain on land: `game-rain`. Collisions and weight: `game-physics`.
 
 | Technique | What it gives | Where to start in Unreal | Check |
 |---|---|---|---|

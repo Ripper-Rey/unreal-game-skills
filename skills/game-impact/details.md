@@ -27,15 +27,35 @@ Slow only the two bodies, and count in real time. Timers and delays follow the s
 // In one component that owns hit stop for the whole fight.
 void UHitStop::Begin(AActor* A, AActor* B, float Seconds)
 {
+    const double Now = GetWorld()->GetRealTimeSeconds();
+    if (EndsAt > Now && First.Get() == A && Second.Get() == B)
+    {
+        EndsAt = FMath::Max(EndsAt, Now + Seconds);   // same two again: the later end counts
+        return;
+    }
     End();                                   // never stack two
     First = A; Second = B;
     if (First.IsValid())  First->CustomTimeDilation = 0.05f;
     if (Second.IsValid()) Second->CustomTimeDilation = 0.05f;
-    EndsAt = GetWorld()->GetRealTimeSeconds() + Seconds;
+    EndsAt = Now + Seconds;                  // EndsAt is a double
 }
-// In Tick: if (GetWorld()->GetRealTimeSeconds() >= EndsAt) End();  End() sets both back to 1.
+// In Tick: if (GetWorld()->GetRealTimeSeconds() >= EndsAt) End();  End() sets both back to 1 and EndsAt to 0.
 ```
 Put this component on something that outlives the fight, such as the player controller. If its owner is deleted in the pause, nobody sets the speed back. `First` and `Second` are weak pointers, because an enemy can die in the pause. Put both back to 1 also on death, skip, pause menu and level change. Do not change what something else set: if the world is already in slow motion, leave hit stop out.
+
+**Two hits close together:** the later end counts. If the first one ends the pause for both, the second blow feels empty. That is why the code only moves `EndsAt` when a pause is already running for the same two. After a pause a press made during it still counts.
+
+## Three sizes for everything
+| Size | For | Shake | Hit stop | What else |
+|---|---|---|---|---|
+| Small | Step, touch, button | none or hardly any | none | one sound |
+| Middle | Landing, normal hit | about a quarter | 2 to 4 frames | dust, body reacts |
+| Large | The few that matter | full | 6 to 10 frames | debris, light, room answers |
+
+One call, "feedback, size, place", so nobody tunes each event alone. Add one thing at a time and stop when the blow is understood. A better pose beats more effects.
+
+## Shake that always ends
+Keep one value from 0 to 1. Every blow adds its **strength** (not yet squared), never above 1, and the value falls by about 2.5 to 4 per real second, so even the largest is over in 0.25 to 0.4 s. Shake with the **square** of the value, as in the formula above: small ones almost vanish, large ones stay strong, and several blows do not pile up. Move along smooth noise. A new random place each frame looks like a fault in the picture. Add the shake last, after the camera has followed, and multiply it by the player's setting.
 
 ## Contact
 - Measure the gap between the two surfaces at the contact frame. Aim for 0 to 2 cm inside the cloth.

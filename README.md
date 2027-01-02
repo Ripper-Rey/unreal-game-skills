@@ -1,6 +1,6 @@
 # Game skills for Claude Code
 
-Twenty-one skills that help Claude Code build a 3D game in Unreal Engine 5. They give values to start from, recipes, common faults with their causes, and ways to measure if something worked.
+Twenty-four skills that help Claude Code build a 3D game in Unreal Engine 5. They give values to start from, recipes, common faults with their causes, and ways to measure if something worked.
 
 They were made while building a third-person story game. Most engine names were looked up in the Unreal Engine 5.9 source. The code examples are short patterns and were not compiled as they stand. The numbers are starting points, so test them in your own game.
 
@@ -13,6 +13,7 @@ They were made while building a third-person story game. Most engine names were 
 | [game-design-guide](skills/game-design-guide/SKILL.md) | What to decide first, which skill to use, when something is done |
 | [game-testing](skills/game-testing/SKILL.md) | Automatic tests, faults that come and go, honest proof |
 | [game-performance](skills/game-performance/SKILL.md) | Frame time, memory and size of the finished game |
+| [game-code](skills/game-code/SKILL.md) | C++, Blueprints, input, building and the finished game |
 
 ### Story and camera
 
@@ -22,6 +23,7 @@ They were made while building a third-person story game. Most engine names were 
 | [game-camera](skills/game-camera/SKILL.md) | Follow, blends, focus, jitter, clipping and comfort |
 | [game-fight-scenes](skills/game-fight-scenes/SKILL.md) | Weapon contact, slow motion, frozen moments and fight cameras |
 | [game-faces](skills/game-faces/SKILL.md) | Eyes, feelings, speech, hair and light on a face |
+| [game-conversations](skills/game-conversations/SKILL.md) | Talk, choices, remarks during play, one runner for all lines |
 | [game-sound](skills/game-sound/SKILL.md) | Voices, steps, weather, silence and loudness |
 | [game-interface](skills/game-interface/SKILL.md) | Hints, subtitles, menus, controls and saving |
 
@@ -31,6 +33,7 @@ They were made while building a third-person story game. Most engine names were 
 |---|---|
 | [game-movement](skills/game-movement/SKILL.md) | How characters walk, run, jump, climb, fight and fall |
 | [game-impact](skills/game-impact/SKILL.md) | Building characters and staging heavy blows |
+| [game-physics](skills/game-physics/SKILL.md) | Falling, stacking, collisions, weight and frame rate |
 | [game-animals](skills/game-animals/SKILL.md) | Skeleton, muscles, gaits and stride timing of animals |
 | [game-creature-ai](skills/game-creature-ai/SKILL.md) | Sight, hearing, stalking, charging, fleeing and companions |
 
@@ -55,9 +58,9 @@ Copy the folders inside `skills/` into `.claude/skills/` of your project, so tha
 
 Ask for what you need, for example "the feet slide when my character runs" or "this rock looks like plastic". Claude picks the matching skill.
 
-## More skills
+## Thanks
 
-For code that is closer to one engine, such as C++ classes, Blueprints, Niagara or packaging, see [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (Apache 2.0, by other authors). Nothing from there is copied here.
+Some lessons in these skills were learned from [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (Apache 2.0, by its own authors), among them audio, AI, level checks, saving, physics, input and packaging. They are written in new words and fitted to Unreal story games. If you work with other engines, look there.
 
 ## Licence
 
